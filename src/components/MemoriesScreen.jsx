@@ -1,10 +1,35 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
-import woodBg from "../assets/images/memory.png";
+import photo1 from "../assets/images/photo_1.jpg";
+import photo2 from "../assets/images/photo_2.jpg";
+import photo3 from "../assets/images/photo_3.jpg";
+import photo4 from "../assets/images/photo_4.jpg";
+import photo5 from "../assets/images/photo_5.jpg";
+import photo6 from "../assets/images/photo_6.jpg";
+import photo7 from "../assets/images/photo_7.jpg";
+import photo8 from "../assets/images/photo_8.jpg";
+import photo10 from "../assets/images/photo_10.jpg";
+import photo11 from "../assets/images/photo_11.jpg";
+import photo12 from "../assets/images/photo_12.jpg";
+import photo13 from "../assets/images/photo_13.jpg";
+
+const photos = [
+  photo1,
+  photo2,
+  photo3,
+  photo4,
+  photo5,
+  photo6,
+  photo7,
+  photo8,
+  photo10,
+  photo11,
+  photo12,
+  photo13,
+];
 
 export default function MemoriesScreen({ active, onBack }) {
   const containerRef = useRef(null);
-  const imageScrollRef = useRef(null);
   const hasAnimated = useRef(false);
 
   const [isDesktop, setIsDesktop] = useState(window.innerWidth > 640);
@@ -26,14 +51,6 @@ export default function MemoriesScreen({ active, onBack }) {
       { x: "0%", opacity: 1, duration: 0.8, ease: "power3.out" },
     );
   }, [active]);
-
-  // Center scroll on mobile only
-  const handleImageLoad = () => {
-    if (!isDesktop && imageScrollRef.current) {
-      const el = imageScrollRef.current;
-      el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
-    }
-  };
 
   // Floating hearts
   useEffect(() => {
@@ -118,56 +135,41 @@ export default function MemoriesScreen({ active, onBack }) {
         />
       </div>
 
-      {/* 2. Image container – responsive magic happens here */}
+      {/* 2. Responsive photo gallery */}
       <div
-        ref={imageScrollRef}
-        className="hide-scrollbar"
+        className="mx-auto grid w-full gap-3 p-3 sm:gap-4 sm:p-5"
         style={
           isDesktop
             ? {
-                // Desktop: image fills the width, height auto, we scroll vertically
-                width: "100%",
-                height: "auto",
-                overflowX: "hidden",
-                overflowY: "hidden",
+                maxWidth: "1200px",
+                gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
                 borderRadius: "0.5rem",
                 boxShadow: "0 8px 30px rgba(0,0,0,0.1)",
                 border: "4px solid #FFF",
               }
             : {
-                // Mobile: your beloved horizontally scrollable frame
-                overflowX: "auto",
-                overflowY: "hidden",
-                width: "100%",
-                height: "60vh",
+                gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
                 borderRadius: "0.5rem",
                 boxShadow: "0 8px 30px rgba(0,0,0,0.1)",
                 border: "4px solid #FFF",
-                maxWidth: "95vw",
-                margin: "0 auto",
               }
         }
       >
-        <img
-          src={woodBg}
-          alt="Our memories"
-          onLoad={handleImageLoad}
-          style={
-            isDesktop
-              ? {
-                  width: "100%",
-                  height: "auto",
-                  display: "block",
-                }
-              : {
-                  height: "100%",
-                  width: "auto",
-                  display: "block",
-                  maxWidth: "none",
-                  margin: "0 auto",
-                }
-          }
-        />
+        {photos.map((photo, index) => (
+          <img
+            key={photo}
+            src={photo}
+            alt={`Memory ${index + 1}`}
+            loading="lazy"
+            style={{
+              width: "100%",
+              aspectRatio: "4 / 5",
+              objectFit: "cover",
+              display: "block",
+              borderRadius: "0.25rem",
+            }}
+          />
+        ))}
       </div>
 
       {/* 3. Return button */}
@@ -188,15 +190,6 @@ export default function MemoriesScreen({ active, onBack }) {
         </button>
       </div>
 
-      <style>{`
-        .hide-scrollbar::-webkit-scrollbar {
-          display: none;
-        }
-        .hide-scrollbar {
-          -ms-overflow-style: none;
-          scrollbar-width: none;
-        }
-      `}</style>
     </div>
   );
 }

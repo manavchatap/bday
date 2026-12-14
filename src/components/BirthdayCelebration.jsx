@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import celebrateSticker from "../assets/stickers/celebrate.gif";
 
-export default function BirthdayCelebration() {
+export default function BirthdayCelebration({ onNext }) {
   const svgRef = useRef(null);
   const stickerRef = useRef(null);
   const confettiContainerRef = useRef(null);
@@ -105,7 +105,7 @@ export default function BirthdayCelebration() {
           textAnchor="middle"
         >
           <textPath href="#rainbowPath" startOffset="50%">
-            Happy 20th Birthday My baby Girl!
+            Happy 22nd Birthday My baby Girl!
           </textPath>
         </text>
       </svg>
@@ -118,6 +118,16 @@ export default function BirthdayCelebration() {
         className="w-36 h-36 sm:w-48 sm:h-48 md:w-56 md:h-56 object-contain"
         style={{ opacity: 0 }}
       />
+
+      {onNext && (
+        <button
+          type="button"
+          onClick={onNext}
+          className="mt-2 px-6 py-3 rounded-full font-semibold text-white bg-red-600 shadow-lg transition-transform hover:scale-105 active:scale-95"
+        >
+          Continue
+        </button>
+      )}
     </div>
   );
 }

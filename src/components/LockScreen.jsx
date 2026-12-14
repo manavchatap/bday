@@ -57,7 +57,7 @@ export default function LockScreen({ active, onBack }) {
           <iframe
             width="100%"
             height="100%"
-            src="https://www.youtube.com/embed/_jBxIzrxfCs?si=L9NX29KoebBtdl-B"
+            src="https://www.youtube.com/watch?v=l5sgIqzlPXc"
             title="YouTube video player"
             frameBorder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -67,6 +67,16 @@ export default function LockScreen({ active, onBack }) {
           />
         </div>
 
+        <a
+          href="https://www.youtube.com/watch?v=l5sgIqzlPXc"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mb-4 rounded-full bg-red-600 px-5 py-2 font-semibold text-white shadow transition hover:bg-red-700"
+          style={{ fontFamily: "'Montserrat', sans-serif" }}
+        >
+          Open song on YouTube
+        </a>
+
         {/* 3. Song title */}
         <p
           className="text-center font-semibold text-red-600 mb-4 sm:mb-6"
@@ -75,7 +85,7 @@ export default function LockScreen({ active, onBack }) {
             fontSize: "clamp(0.85rem, 2.5vw, 1.2rem)",
           }}
         >
-          ထူးအယ်လင်း - မင်းလေးနားလည်
+          Maula Mere Maula - Anwar
         </p>
 
         {/* 4. Dotted line */}
@@ -91,7 +101,7 @@ export default function LockScreen({ active, onBack }) {
             lineHeight: 1.2,
           }}
         >
-          Song about you
+          Song for you
         </h1>
 
         {/* 6. Return button */}

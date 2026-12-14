@@ -95,12 +95,12 @@ export default function TypewriterSequence({ refs, onSuccess, onVideoEnd }) {
     if (failCount === 0)
       return {
         sticker: amazedSparkle,
-        text: "Enter our special telegram code",
+        text: "This day is everything to me",
       };
     if (failCount === 1)
       return {
         sticker: thinking,
-        text: "I think you mistyped the password.\nIt is our telegram code!",
+        text: "I think you mistyped the password.\nIt's your day BEBU!",
       };
     if (failCount === 2)
       return {
@@ -181,7 +181,7 @@ export default function TypewriterSequence({ refs, onSuccess, onVideoEnd }) {
 
   // --- Password submit ---
   const handlePasswordSubmit = (password) => {
-    if (password === "1027") {
+    if (password === "1612") {
       setIsSuccess(true);
     } else {
       setWrongPassword(true);

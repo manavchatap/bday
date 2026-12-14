@@ -211,14 +211,14 @@ export default function MessageScreen({ active, onBack }) {
           </p>
           <div className="mt-8 animate-fade-up delay-2">
             <h1 className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-stone-800 leading-tight romantic-glow">
-              Happy 20th Birthday
+              Happy 22nd Birthday
             </h1>
           </div>
           <div className="flex justify-center mt-10 animate-fade-up delay-2">
             <div className="section-divider"></div>
           </div>
           <p className="font-body text-stone-600 text-lg sm:text-xl md:text-2xl italic mt-8 animate-fade-up delay-3 leading-relaxed">
-            ပါဗျ ကိုကိုအချစ်ရဆုံး​ကောင်မ​လေး​ရေ 🥰
+            Garguuuuu 🥰
           </p>
           <div className="mt-12 hero-accent">
             <svg
@@ -245,17 +245,13 @@ export default function MessageScreen({ active, onBack }) {
         {/* Section 1 */}
         <section className="letter-section mb-16 sm:mb-20 animate-fade-up delay-4">
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose">
-            ဒီ​နေ့က က​လေး​လေးရဲ့​မွေး​နေ့ဖြစ်​တဲ့အပြင် က​လေး​လေးဘ၀ရဲ့ chapter
-            သစ်တစ်ခု စတင်လိုက်တဲ့​နေ့​လေးဖြစ်လို ကိုကိုအတွက် တကယ်ကို
-            ထူးခြားတဲ့​​နေ့​လေးပါဗျ 🥰
+            Since the day one of our journey to pune, you've been my sunshine, my smile, and my everything. Every moment with you is a treasure, and I can't wait to create countless more memories together.
           </p>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            က​လေး​လေးရဲ့ ဆယ်​ကျောက်သက်အရွယ်​လေး ကုန်ဆုံးသွားပြီဆို​ပေမယ့်
-            ​ရှေ့​လျောက်ကြုံ​တွေ့ရမယ့် အ​ကောင်းဆုံးနှစ်​တွေက အခုမှ လာမှာပါဗျ 🥰
+            I want you to be my forever partner, so don't ever think of leaving me 🥰
           </p>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            ဒီခရီးလမ်းမှာ က​လေး​လေးနဲ့ အတူရှိခွင့်ရတဲ့အတွက်လည်း ကိုကို တကယ်ပဲ​
-            ​ကျေးဇူးတင်ပါတယ်ဗျ 💕
+            I want to change for you, be the best version of myself for you, and I will.💕
           </p>
         </section>
 
@@ -263,8 +259,8 @@ export default function MessageScreen({ active, onBack }) {
         <div className="my-16 sm:my-20 md:my-24 animate-fade-up delay-5">
           <div className="quote-box">
             <p className="font-display text-2xl sm:text-3xl md:text-4xl text-amber-900 italic leading-snug">
-              က​လေး​လေးက ကိုကိုအတွက် စကားလုံး​တွေနဲ့​တောင်
-              ​ဖော်ပြလိုမရနိုင်​လောက်​အောင် အဓိပ္ပါယ်အရမ်းရှိတဲ့သူ
+              Rakhlu chupake kahi mai tujhko ,
+              Saaya bhi tera na mai duuuuuuuuuuuuuu
             </p>
           </div>
           <div className="flex justify-center mt-10">
@@ -275,15 +271,13 @@ export default function MessageScreen({ active, onBack }) {
         {/* Section 2 */}
         <section className="letter-section mb-16 sm:mb-20 animate-fade-up delay-5">
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose">
-            ကိုကို ​ဘေးမှာ အမြဲရှိ အမြဲ support ​ပေးတဲ့အတွက်လည်း ကိုကို
-            အရမ်း​ကျေးဇူးတင်ပါတယ်ဗျ 🫂
+            Your'e the one who understood me 🫂
           </p>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            က​လေး​လေး ကအသက်၂၀ပြည့်​လည်း ကိုကိုအတွက်
-            အမြဲချစ်စရာ​ကောင်းတဲ့က​လေး​​လေး ဖြစ်​နေမှာပါဗျ 😚
+            I know sometimes I make you feel angry, but I love to roast you😚
           </p>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            က​လေး​လေးအသက်ပိုကြီးလာ​လေ​လေ ကိုကိုက ပိုချစ်လာ​လေပါဗျ 💘
+            I want to see you angry, I want to see you laugh kyuki tu donome achi dikhti hai💘
           </p>
         </section>
 
@@ -293,16 +287,13 @@ export default function MessageScreen({ active, onBack }) {
             About You
           </h2>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose">
-            က​လေး​လေးဟာ ရုပ်ရည်လှပတာသာမက က​လေး​လေးရဲ့စိတ်ထား​လေးကပါ
-            အရမ်းကိုဖြူစင်သန့်ရှင်းပါတယ်ဗျ။
+            You're beautiful, you're kind, you're loving.
           </p>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            က​လေး​လေးရဲ့ ကြင်နာမှု၊ က​လေး​လေးရဲ့အပြုံး​လေး​တွေ၊ က​လေး​လေး
-            ကိုယ်တိုင်​တောင်သတိမထားမိပဲ လုပ်လိုက်တဲ့ အပြုမူ​လေး​တွေက ကိုကိုကို
-            ​နေ့တိုင်းပိုပြီးအချစ်တိုး​စေပါတယ်ဗျ 😍
+            You're confident, you know how to talk with others, you respect others, tu sabko sath leke chlti hai
           </p>
           <p className="font-display text-xl sm:text-2xl md:text-3xl text-amber-700 italic mt-8">
-            I love your attitude 💘
+           All this things makes you special and I am attracted towards your heart, I think its pure and I feel secure with you. I trust you Gargi.
           </p>
         </section>
 
@@ -312,37 +303,13 @@ export default function MessageScreen({ active, onBack }) {
             Our Moments
           </h2>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose">
-            က​လေး​လေးနဲ့ အတူရှိတဲ့အချိန်​တွေက ကိုကိုကို တန်ဖိုးထားရတဲ့
-            အမှတ်တရ​တွေ အများကြီး​ပေးခဲ့ ပါတယ်ဗျ။
+            Vo tera pehli kiss pe gobar pr per rkhna 😂
           </p>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            ​သေးငယ်တဲ့ အခိုက်အတန့်​တွေကအစ ကြီးမားတဲ့အဖြစ်အပျက်​တွေအထိ
-            က​လေး​လေးနဲ့အတူရှိ​နေလိုသာ ပိုပြီးထူးခြားခဲ့တာပါဗျ 😍
+            ​vo tera hangout krte waqt bhag kar gir jana 😂
           </p>
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            က​လေး​​လေး ဟာကိုကိုရည်းစားတင်မဟုတ်ဘဲ ကိုကိုရဲ့​ပျော်ရွှင်မှု၊
-            ကိုကိုရဲ့လုံခြုံရာ​နေရာ​လေးနဲ့ ကိုကိုအတွက်
-            အ​ရေးပါဆုံးသူတစ်​ယောက်ပါဗျ 🥰
-          </p>
-        </section>
-
-        {/* Section 5 */}
-        <section className="letter-section mb-16 sm:mb-20 animate-fade-up delay-7">
-          <h2 className="section-title font-display text-2xl sm:text-3xl md:text-4xl text-stone-800 mb-8">
-            I Believe In You
-          </h2>
-          <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose">
-            က​လေး​လေးရဲ့ အိမ်မက်​တွေ၊ က​လေး​လေးရဲ့ လုပ်နိုင်စွမ်း​တွေအားလုံးကို
-            ကိုကိုယုံကြည်ပါတယ်ဗျ။ က​လေး​လေး ဟာ ဘယ်​တော့မှမညံ့ပါဘူးဗျ။
-          </p>
-          <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            က​လေး​လေးက အလားအလာ​တွေအများကြီးရှိသလို က​လေး​လေးရဲ့အနာဂတ်ဟာလည်း
-            အမြဲ​တောက်ပ​နေမှာပါဗျ 🥰
-          </p>
-          <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose mt-6">
-            ဘယ်လိုလို အခက်အခဲ​တွေဖြစ်​နေပ​စေ က​လေး​လေး​ကျော်ဖြတ်နိုင်မှာဖြစ်သလို
-            ကိုကိုလည်း က​လေး​လေး​ဘေးက​နေ အမြဲတမ်း ပံ့ပိုး​ပေးပြီး
-            အား​ပေး​နေမယ့်သူတစ်​ယောက် ဖြစ်​နေမှာပါဗျ 🥰
+            Nahi bhulunga mai jabtak hai jaan, jabtak hai jaan 🥰
           </p>
         </section>
 
@@ -353,16 +320,16 @@ export default function MessageScreen({ active, onBack }) {
           </h2>
           <div className="max-w-2xl mx-auto space-y-6 sm:space-y-8">
             <p className="font-body text-stone-600 text-lg sm:text-xl md:text-2xl italic leading-relaxed">
-              အိမ်မက်​တွေ ​အောင်မြင်စွာဖြစ်လာပါ​စေ 🥰
+              Ganpati Bappa Morya 🥰
             </p>
             <p className="font-body text-stone-600 text-lg sm:text-xl md:text-2xl italic leading-relaxed">
-              ဘ၀မှာ လွတ်လပ်​သော သူတစ်​ယောက်ဖြစ်​ပါ​စေ
+              May you will get more happiness, good health (same for your family) 
             </p>
             <p className="font-body text-stone-600 text-lg sm:text-xl md:text-2xl italic leading-relaxed">
-              အမြဲ​ပျော်ရွှင် ​အေးချမ်းရ​သော ဘ၀​လေးရပါ​စေ
+              Tu mast paisa kamay, enjoy kare (mere sath)
             </p>
             <p className="font-body text-stone-600 text-lg sm:text-xl md:text-2xl italic leading-relaxed">
-              ကျန်းကျန်းမာမာ ချမ်းချမ်းသာသာ နဲ့ဖြတ်​ကျော်နိုင်ပါ​စေ 😇
+              And teri saari wishes puri ho 😇
             </p>
           </div>
         </section>
@@ -370,8 +337,7 @@ export default function MessageScreen({ active, onBack }) {
         {/* Gratitude */}
         <section className="letter-section mb-16 sm:mb-20 animate-fade-up delay-7">
           <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose">
-            ကိုကိုကို ချစ်​ပေးလို၊ နားလည်​ပေးလိုနဲ့ က​လေး​လေးရှိရုံနဲ့တင်
-            ကိုကိုဘ၀ကို ပို​ကောင်း​အောင် လုပ်​ပေးလို ​ကျေးဇူးအများကြီးတင်ပါတယ်ဗျ
+            Bas khush raha kar, negative thoughts aaye to laat marke bhaga dena ( mujhe nhi thoughts ko ) samjh gayi na
             🥰
           </p>
         </section>
@@ -387,7 +353,7 @@ export default function MessageScreen({ active, onBack }) {
               <div className="section-divider"></div>
             </div>
             <p className="font-body text-stone-700 text-lg sm:text-xl md:text-2xl leading-relaxed lg:leading-loose max-w-2xl mx-auto">
-              Happy 20th birthday once again, my love. This is just the
+              Happy 22nd birthday once again, my love. This is just the
               beginning of something beautiful, and I'm so excited to see where
               life takes us together.
             </p>

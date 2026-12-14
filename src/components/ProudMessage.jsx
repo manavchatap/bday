@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import shySticker from "../assets/stickers/shy.gif"; // your sticker
 
-export default function ProudMessage() {
+export default function ProudMessage({ onNext }) {
   const containerRef = useRef(null);
   const stickerRef = useRef(null);
 
@@ -57,6 +57,16 @@ export default function ProudMessage() {
           />
         </div>
       </div>
+
+      {onNext && (
+        <button
+          type="button"
+          onClick={onNext}
+          className="absolute bottom-8 px-6 py-3 rounded-full font-semibold text-white bg-red-600 shadow-lg transition-transform hover:scale-105 active:scale-95"
+        >
+          Continue
+        </button>
+      )}
     </div>
   );
 }

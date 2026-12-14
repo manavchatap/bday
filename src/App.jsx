@@ -196,7 +196,7 @@ export default function App() {
             className="absolute inset-0"
             style={{ display: screenIndex === 0 ? "block" : "none" }}
           >
-            <BirthdayCelebration />
+            <BirthdayCelebration onNext={() => transition(1)} />
           </div>
 
           {/* 1 – Proud */}
@@ -205,7 +205,7 @@ export default function App() {
             className="absolute inset-0"
             style={{ display: screenIndex === 1 ? "block" : "none" }}
           >
-            <ProudMessage />
+            <ProudMessage onNext={() => transition(2)} />
           </div>
 
           {/* 2 – Cake */}
