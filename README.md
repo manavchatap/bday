@@ -1,4 +1,4 @@
-# 💌 A Birthday Surprise for the One Who Has My Heart
+# A Birthday Surprise 
 
 A fully interactive, story‑driven birthday web experience built with **React**, **Three.js**, **GSAP**, and a whole lot of love.  
 She’ll type a secret code, blow out a 3D cake through the microphone, and unwrap memories, songs, and messages made just for her.
